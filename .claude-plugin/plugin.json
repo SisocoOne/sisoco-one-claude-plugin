@@ -19,7 +19,13 @@
     "counterparty risk",
     "portfolio monitoring",
     "Companies House",
-    "sanctions screening"
+    "sanctions screening",
+    "UHNWI",
+    "lenders",
+    "credit risk"
   ],
-  "privacyPolicyUrl": "https://api.sisoco.co.uk/privacy"
+  "privacyPolicyUrl": "https://api.sisoco.co.uk/privacy",
+  "supportUrl": "mailto:info@sisoco.co.uk",
+  "documentationUrl": "https://api.sisoco.co.uk/docs/mcp",
+  "termsOfServiceUrl": "https://api.sisoco.co.uk/terms"
 }
