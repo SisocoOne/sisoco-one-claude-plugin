@@ -1,0 +1,15 @@
+{
+  "name": "sisoco-one",
+  "owner": {
+    "name": "Sisoco Partners Ltd",
+    "email": "info@sisoco.co.uk"
+  },
+  "description": "Sisoco One plugins for Claude: UK and EU company checks and monitoring from the official registers.",
+  "plugins": [
+    {
+      "name": "sisoco-one",
+      "source": "./",
+      "description": "UK and EU company checks and monitoring from the official registers, for private markets, family offices, lenders and compliance teams."
+    }
+  ]
+}

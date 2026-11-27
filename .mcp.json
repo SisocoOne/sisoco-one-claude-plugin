@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sisoco-one": {
+      "type": "http",
+      "url": "https://api.sisoco.co.uk/mcp/account"
+    }
+  }
+}

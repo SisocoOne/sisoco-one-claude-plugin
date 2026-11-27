@@ -1,0 +1,39 @@
+# Sisoco One for Claude
+
+Check and monitor UK and EU companies from the official registers, straight from Claude. Built for private markets and family office teams, lenders, credit, procurement and compliance: anyone who needs to know who owns a company, whether it is still trading, and what changed.
+
+Every answer is a fact from an official register with a link to the record: Companies House, The Gazette, BODACC (France), GLEIF, and the UK, EU and US (OFAC) sanctions lists. Sisoco One gives facts, never scores, verdicts or financial advice. Sanctions results are possible matches for a person to review.
+
+## Install
+
+In Claude, find **Sisoco One** in the directory and press **Connect**. In Claude Code:
+
+```
+/plugin install sisoco-one --marketplace SisocoOne/sisoco-one-claude-plugin
+```
+
+## What you get
+
+**The Sisoco One connector** (`https://api.sisoco.co.uk/mcp/account`): sign in with your work email and press Allow. A free account is created if you have none. Tools: company check, search, officers, ownership chain (persons with significant control, followed upwards), LEI record and parents, recent events, and monitoring (watch a list of companies, then ask what changed).
+
+**Skills** that turn the tools into ready workflows:
+
+| Skill | What it does |
+|---|---|
+| `counterparty-check` | One company: identity, status, owners, officers, charges, insolvency, overdue filings and possible sanctions matches, as a sourced brief. |
+| `private-markets-diligence` | A target, co-investor, GP or portfolio company: ownership and control chain, group and LEI links, red flags from the registers, and what to verify next. |
+| `portfolio-monitoring` | Watch a list of holdings, borrowers, suppliers or counterparties (up to 100 per call) and confirm what is watched. |
+| `watchlist-digest` | What changed across everything you watch since a date or your last digest, grouped by severity. |
+| `kyb-onboarding` | A know-your-business pack for onboarding a client, supplier or investee: the facts and sources a compliance file needs. |
+
+## Plans and pricing
+
+Plans are sized by the companies you watch; a check costs one lookup from your plan. See [plans](https://api.sisoco.co.uk/plans).
+
+## Data and privacy
+
+The plugin sends only what you ask Claude to check (company names, numbers, LEIs) to Sisoco One at `api.sisoco.co.uk`, over the connector you approved. Nothing else is read, run or sent. Connected apps are listed on your [account page](https://api.sisoco.co.uk/app#connections), where you can disconnect them. Privacy notice: https://api.sisoco.co.uk/privacy. Terms: https://api.sisoco.co.uk/terms.
+
+## Support
+
+info@sisoco.co.uk · 020 3951 3810 · Sisoco Partners Ltd, 118 Pall Mall, London SW1Y 5ED. Documentation: https://api.sisoco.co.uk/docs/mcp.
