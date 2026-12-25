@@ -1,8 +1,8 @@
 # Sisoco One for Claude
 
-See which companies and funds may need debt next in the UK, US and Europe, and check and monitor UK and EU companies from the official registers, straight from Claude. Built for private markets and family office teams, lenders, credit, procurement and compliance: anyone who needs to know who owns a company, whether it is still trading, and what changed.
+See which companies and funds may need debt next, in the UK, US and Europe. Check and monitor UK and EU companies from the official registers. All straight from Claude. Built for private markets and family office teams, lenders, credit, procurement and compliance: anyone who needs to know who owns a company, whether it is still trading, and what changed.
 
-Company checks return facts from official registers with a link to the record: Companies House, The Gazette, the French company register, BODACC (France), GLEIF, and the UK, EU and US (OFAC) sanctions lists. Checks are facts, never scores, verdicts or financial advice. Debt opportunities come from official UK, US and EU sources; an indicative size says so, and UK ones carry a likelihood grade. Sanctions results are possible matches for a person to review.
+Company checks return facts from official registers, each with a link to the record. Sources: Companies House, The Gazette, the French company register, BODACC (France), GLEIF, and the UK, EU and US (OFAC) sanctions lists. Checks are facts, never scores, verdicts or financial advice. Debt opportunities come from official UK, US and EU sources; an indicative size says so, and UK ones carry a likelihood grade. Sanctions results are possible matches for a person to review.
 
 ## Install
 
