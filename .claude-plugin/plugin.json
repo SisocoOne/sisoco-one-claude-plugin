@@ -1,8 +1,8 @@
 {
   "name": "sisoco-one",
   "displayName": "Sisoco One",
-  "version": "0.1.0",
-  "description": "UK and EU company checks and monitoring from the official registers, for private markets, family offices, lenders and compliance teams: ownership and control, insolvency, charges, overdue filings and possible sanctions matches, each with its official source.",
+  "version": "0.2.0",
+  "description": "Debt opportunities in the UK, US and Europe (Sisoco One Origination accounts), plus UK and EU company checks and monitoring from the official registers, for private markets, family offices, lenders and compliance teams: ownership and control, insolvency, charges, overdue filings and possible sanctions matches, each with its official source.",
   "author": {
     "name": "Sisoco Partners Ltd",
     "url": "https://www.sisoco.co.uk",
@@ -12,6 +12,9 @@
   "repository": "https://github.com/SisocoOne/sisoco-one-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "debt opportunities",
+    "deal origination",
+    "private credit",
     "due diligence",
     "private markets",
     "family office",
