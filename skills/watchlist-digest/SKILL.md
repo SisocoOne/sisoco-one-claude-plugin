@@ -10,7 +10,7 @@ Summarise changes across the user's Sisoco One watchlist.
 ## Steps
 
 1. **Choose the period.** Use the date the user gives. Otherwise, if a cursor from an earlier digest is in the conversation, use it; if not, default to the last 7 days and say so.
-2. **Fetch changes.** Call `sisoco_watchlist_changes` with `since` (or `cursor`), optionally filtered by `severity` (for example `["warning", "critical"]`) or `types` if the user asked for specific events. Page with `meta.next_cursor` until there are no more items.
+2. **Fetch changes.** Call `sisoco_watchlist_changes` with `since` (a date and time with offset, for example `2026-12-18T00:00:00Z`) or `cursor`, optionally filtered by `severity` (for example `["warning", "critical"]`) or `types` if the user asked for specific events. Page with `meta.next_cursor` until there are no more items.
 3. **Write the digest:**
    - **Needs attention** (critical, then warning): company, event, date, one-line description, source link, and the user's `client_reference` if set.
    - **For information:** other events, grouped by company.
@@ -19,6 +19,7 @@ Summarise changes across the user's Sisoco One watchlist.
 
 ## Rules
 
+- Status, ownership, director, charge and overdue-filing changes cover UK companies only; insolvency notices cover UK and French companies. No change shown for another company does not mean nothing happened.
 - Report events as published by the register, with their source links; do not add judgements about the companies.
 - Sanctions items are possible matches for a person to review.
 - Reading changes costs no lookups.
